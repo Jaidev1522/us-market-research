@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pkl
+*.log
+.ipynb_checkpoints/
+.env
+# Bloomberg data is licensed for individual use: never commit it
+ai_debt/data/*
+!ai_debt/data/.gitkeep
+ai_debt/charts/
