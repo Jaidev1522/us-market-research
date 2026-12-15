@@ -1,6 +1,6 @@
 # US Market Research Projects
 
-Four research projects on US equity and credit markets by **Jaidev Singh Parhar** (Economics, Purdue University). Each one asks a single question, answers it with data, and ends in a two-page memo that makes a call.
+Four research projects on US equity and credit markets by **Jaidev Singh Parhar** (Economics, Purdue University). Each one asks a single question, answers it with data, and ends in a short memo that makes a call.
 
 Portfolio site: [jaidevsinghparhar.netlify.app](https://jaidevsinghparhar.netlify.app)
 
@@ -9,9 +9,9 @@ Portfolio site: [jaidevsinghparhar.netlify.app](https://jaidevsinghparhar.netlif
 | Project | Question | Headline finding | Memo |
 |---|---|---|---|
 | Fed-day event study | Which sectors carry the risk when the Fed surprises? | Regional banks fall 1.9% per 10bp hawkish surprise, about 2x the S&P 500 | [PDF](memos/01_fed_day_memo.pdf) |
-| Tariff exposure screen | Did the market punish the right tariff losers in 2025? | China exposure predicted losses (t = 4.6); over-punished stocks later beat the S&P 500 by a median 12% | [PDF](memos/03_tariff_memo.pdf) |
-| Buyback timing | Do companies buy back their stock cheap? | Across $7.3tn of buybacks, the median company paid 1.5% more than a rules-based buyer | [PDF](memos/02_buyback_memo.pdf) |
-| AI data center debt | Does AI infrastructure debt outlast the contracts and chips behind it? | See [ai_debt/](ai_debt/) (memo in progress) | Coming soon |
+| Tariff exposure screen | Did the market punish the right tariff losers in 2025? | China exposure predicted losses (t = 4.6); over-punished stocks later beat the S&P 500 by a median 12% (10% in a stricter check) | [PDF](memos/03_tariff_memo.pdf) |
+| Buyback timing | Do companies buy back their stock cheap? | Across $7.0tn of buybacks, the median company paid 1.5% more than a rules-based buyer | [PDF](memos/02_buyback_memo.pdf) |
+| AI data center debt | Does AI infrastructure debt outlast the contracts and chips behind it? | 92% of Meta's $27.3bn Hyperion bond is still owed at end-2033; 56% of CoreWeave's $36.9bn is bullet bonds due 2030–33 | [PDF](memos/04_ai_debt_memo.pdf) |
 
 ## Repository layout
 
@@ -20,9 +20,10 @@ common.py                 shared data helpers (Yahoo Finance, FRED, SEC EDGAR, W
 fed_day_study.py          project 1  -> output_fed/
 tariff_screen.py          project 2  -> output_tariff/
 tariff_exposure_text.py   project 2  -> exposure_text.csv (10-K text mining)
+tariff_robustness.py      project 2  robustness check (score from sell-off days only)
 buyback_timing.py         project 3  -> output_buyback/
 ai_debt/                  project 4  (Bloomberg-based; data not included, see its README)
-memos/                    finished two-page memos (PDF)
+memos/                    finished memos (PDF)
 ```
 
 ## How to run projects 1-3
@@ -39,6 +40,7 @@ export SEC_USER_AGENT="Your Name your_email@example.com"   # SEC blocks requests
 | `python fed_day_study.py` | ~1 min | `output_fed/` |
 | `python tariff_screen.py` | ~2 min | `output_tariff/` (market reaction scores) |
 | `python tariff_exposure_text.py`, then `python tariff_screen.py` again | ~8 min | `exposure_text.csv`, then the exposure test and mispricing ranking |
+| `python tariff_robustness.py` | seconds | robustness check printed to screen |
 | `python buyback_timing.py` | ~5 min | `output_buyback/` |
 
 The Fed study uses FRED's 2-year Treasury yield when FRED is reachable and otherwise falls back to 2-year T-note futures (`ZT=F`), which is what the published results use. Results will shift slightly if you rerun later, because prices and index membership change.

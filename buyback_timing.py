@@ -138,6 +138,9 @@ def run(panel: pd.DataFrame, px: pd.DataFrame):
             rows.append({"ticker": t, **meta.loc[t].to_dict(), **res})
     res = pd.DataFrame(rows).set_index("ticker")
     # Only judge meaningful buyers (>= $1bn cumulative) for the leaderboards
+    # Dual share classes (e.g. GOOGL/GOOG, FOXA/FOX) report the same company-level buybacks;
+    # keep one row per company so totals and counts aren't doubled.
+    res = res.drop_duplicates(subset=["total_buyback_$bn", "first_fy_end", "last_fy_end"])
     big = res[res["total_buyback_$bn"] >= 1].sort_values("timing_score_pct")
     res.sort_values("timing_score_pct").to_csv(f"{OUT}/timing_scores_all.csv")
     big.head(15).to_csv(f"{OUT}/best_allocators.csv")
