@@ -8,10 +8,10 @@ Portfolio site: [jaidevsinghparhar.netlify.app](https://jaidevsinghparhar.netlif
 
 | Project | Question | Headline finding | Memo |
 |---|---|---|---|
-| Fed-day event study | Which sectors carry the risk when the Fed surprises? | Regional banks fall 1.9% per 10bp hawkish surprise, about 2x the S&P 500 | [PDF](memos/01_fed_day_memo.pdf) |
-| Tariff exposure screen | Did the market punish the right tariff losers in 2025? | China exposure predicted losses (t = 4.6); over-punished stocks later beat the S&P 500 by a median 12% (10% in a stricter check) | [PDF](memos/03_tariff_memo.pdf) |
-| Buyback timing | Do companies buy back their stock cheap? | Across $7.0tn of buybacks, the median company paid 1.5% more than a rules-based buyer | [PDF](memos/02_buyback_memo.pdf) |
-| AI data center debt | Does AI infrastructure debt outlast the contracts and chips behind it? | 92% of Meta's $27.3bn Hyperion bond is still owed at end-2033; 56% of CoreWeave's $36.9bn is bullet bonds due 2030–33 | [PDF](memos/04_ai_debt_memo.pdf) |
+| Fed-day event study | Which sectors carry the risk when the Fed surprises? | Regional banks fall 1.9% per 10bp hawkish surprise, about 2x the S&P 500 | [PDF](memos/Fed_Day_memo_Jaidev_Parhar.pdf) |
+| Tariff exposure screen | Did the market punish the right tariff losers in 2025? | China exposure predicted losses (t = 4.6); over-punished stocks later beat the S&P 500 by a median 12% (10% in a stricter check) | [PDF](memos/Tariff_memo_Jaidev_Parhar.pdf) |
+| Buyback timing | Do companies buy back their stock cheap? | Across $7.0tn of buybacks, the median company paid 1.5% more than a rules-based buyer | [PDF](memos/Buyback_memo_Jaidev_Parhar.pdf) |
+| AI data center debt | Does AI infrastructure debt outlast the contracts and chips behind it? | 92% of Meta's $27.3bn Hyperion bond is still owed at end-2033; 56% of CoreWeave's $36.9bn is bullet bonds due 2030–33 | [PDF](memos/AI_Debt_memo_Jaidev_Parhar.pdf) |
 
 ## Repository layout
 
