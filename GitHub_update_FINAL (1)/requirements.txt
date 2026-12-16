@@ -1,9 +1,0 @@
-yfinance
-pandas
-numpy
-statsmodels
-matplotlib
-requests
-lxml
-scipy
-openpyxl
