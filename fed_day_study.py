@@ -2,7 +2,7 @@
 """
 PROJECT 1 - Fed-Day Event Study
 Question: How much do US sectors move per unit of FOMC rate surprise, and did that
-sensitivity change between the hiking cycle (2022-23) and the cut/hold era (2024-26)?
+sensitivity change between the hiking cycle (2022-23) and 2024-26?
 
 Surprise measure: change in the 2-year Treasury yield (FRED DGS2) on the FOMC decision day,
 in basis points. The 2-year is the market's best read on the near-term policy path, so its
@@ -139,9 +139,9 @@ def run(rets, dy2):
     raw = sensitivity(ev, "raw_ret_pct", "full")
     # 2) Relative to the market: abnormal return sensitivity (who moves MORE than beta implies)
     abn = sensitivity(ev[ev.ticker != MARKET], "abn_ret_pct", "full")
-    # 3) Regime split: hiking cycle vs cut/hold era
+    # 3) Regime split: hiking cycle vs 2024-26
     early = sensitivity(ev[ev.date < REGIME_SPLIT], "raw_ret_pct", "2022-23 hiking")
-    late = sensitivity(ev[ev.date >= REGIME_SPLIT], "raw_ret_pct", "2024-26 cut/hold")
+    late = sensitivity(ev[ev.date >= REGIME_SPLIT], "raw_ret_pct", "2024-26")
 
     raw.sort_values("pct_per_10bp").to_csv(f"{OUT}/sensitivity_raw.csv", index=False)
     abn.sort_values("pct_per_10bp").to_csv(f"{OUT}/sensitivity_vs_market.csv", index=False)

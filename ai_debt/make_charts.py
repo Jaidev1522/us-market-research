@@ -42,16 +42,16 @@ fig.tight_layout(); fig.savefig(OUTDIR+"/fig1_hyperion.png", dpi=220); plt.close
 
 # ---------- Fig 2: CoreWeave maturities, bonds vs loans ----------
 yrs  = [2028, 2029, 2030, 2031, 2032, 2033]
-bond = [0, 0, 2.011, 7.0875, 7.4154, 4.200]
-loan = [1.347, 1.231, 8.409, 2.301, 2.900, 0.002]
+bond = [0, 0, 2.011, 7.0875, 7.3988, 4.200]
+loan = [1.347, 1.231, 8.409, 2.301, 7.247, 0.002]
 fig, ax = plt.subplots(figsize=(3.55, 2.9))
 ax.bar(yrs, loan, color=GREY, label="Secured loans (1st lien)")
 ax.bar(yrs, bond, bottom=loan, color=OX, label="Unsecured & convertible bonds (bullet)")
 for X, a, b in zip(yrs, loan, bond):
     ax.text(X, a+b+.25, f"{a+b:.1f}", ha="center", fontsize=7.5)
-ax.set_ylabel("$bn maturing"); ax.set_ylim(0, 12.5); ax.set_xticks(yrs)
+ax.set_ylabel("$bn maturing"); ax.set_ylim(0, 16.5); ax.set_xticks(yrs)
 ax.legend(fontsize=6.5, frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.14), ncol=1)
-ax.set_title("CoreWeave: $36.9bn debt by maturity", loc="left", fontsize=9)
+ax.set_title("CoreWeave: $41.2bn debt by maturity", loc="left", fontsize=9)
 fig.tight_layout(); fig.savefig(OUTDIR+"/fig2_coreweave.png", dpi=220); plt.close(fig)
 
 # ---------- Fig 3: market stress, three panels ----------
@@ -76,6 +76,6 @@ for ax, (s, t, c, iss, _) in zip(axs, spec):
     last = s[-1]; ax.text(last[0], last[1], f" {last[1]:.0f}", fontsize=7.5, color=c, va="center", fontweight="bold")
     if iss: ax.axhline(iss, color="#bbb", lw=.7); ax.text(d("2025-01-15"), iss, f"at issue {iss}", fontsize=6.5, color="#777", va="bottom")
 axs[0].set_ylabel("basis points", fontsize=7.5)
-fig.text(0.99, 0.01, "Dashed line: 25 Nov 2026, when both bonds hit their widest spread", ha="right", fontsize=6.5, color="#666")
+fig.text(0.99, 0.01, "Dashed line: 25 Nov 2026, when both bonds peaked together", ha="right", fontsize=6.5, color="#666")
 fig.tight_layout(rect=(0, 0.03, 1, 1)); fig.savefig(OUTDIR+"/fig3_stress.png", dpi=220); plt.close(fig)
 print("charts ok")

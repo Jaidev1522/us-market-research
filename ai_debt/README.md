@@ -1,13 +1,13 @@
 # AI data center debt: does the debt outlast the deal?
 
-**Status: memo in progress.**
+**Status: finished. Data updated to 16 Dec 2026.**
 
 ## Question
 
 AI infrastructure is increasingly financed with long-dated debt, while the chips inside data centers may be economically obsolete within a few years. This project tests that widely debated risk on actual instruments instead of in the abstract:
 
 - **Meta's Hyperion bond** (Beignet Investor LLC 6.581% 2049, $27.3bn, A+): how much debt is still owed when Meta's initial 4-year lease can end
-- **CoreWeave** ($36.9bn of debt across 23 issues): how much matures in 2030-32, and how much is unsecured bonds that must be refinanced rather than paid down by customer contracts
+- **CoreWeave** ($41.2bn of debt across 25 issues, as of 16 Dec 2026): how much matures in 2030-32, and how much is unsecured bonds that must be refinanced rather than paid down by customer contracts
 - **Market pricing:** spreads on the Hyperion bond and CoreWeave 9.75% 2031, and Oracle's 5-year credit default swap
 
 ## Data
