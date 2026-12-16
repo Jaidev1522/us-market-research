@@ -1,0 +1,68 @@
+bdc,facility,agent,lenders_named,commitment_musd,drawn_musd,allocation_rule,confidence
+ARCC,Revolving Credit Facility,JPMorgan,33,5493,2028,Full list,Pilot (checked vs filings)
+ARCC,SMBC Funding Facility,SMBC,1,1100,563,Sole lender,Pilot (checked vs filings)
+ARCC,Revolving Funding Facility,Wells Fargo,3,2250,1234,Full list,Pilot (checked vs filings)
+ARCC,BNP Funding Facility,BNP Paribas,3,1265,717,Full list,Pilot (checked vs filings)
+BXSL,Revolving Credit Facility,Citibank,19,2425,1447.5,Full list,Pilot (checked vs filings)
+BXSL,Breckenridge Funding Facility,BNP Paribas,2,1175,652.6,Full list,Pilot (checked vs filings)
+BXSL,Big Sky Funding Facility,Bank of America,1,650,585.9,Sole lender,Pilot (checked vs filings)
+BXSL,Jackson Hole Funding Facility,JPMorgan,1,500,22.4,Sole lender,Pilot (checked vs filings)
+BXSL,BXSL 2025-1 Funding Facility,BNP Paribas,1,400,34.8,Sole lender,Pilot (checked vs filings)
+GBDC,Revolving Credit Facility,JPMorgan,18,1997.5,645.6,Full list,Pilot (checked vs filings)
+MAIN,Corporate Credit Facility,Truist,13,1145,432,"Full lender list (13 banks, signature pages 2026-06-30)",Pilot (checked vs filings)
+MAIN,SPV Credit Facility,Truist,2,600,86,"Syndicated, lead share assumed (rule 23)",Pilot (checked vs filings)
+PSEC,Revolving Credit Facility,KeyBank,2,2121.5,562.3,"Syndicated, lead share assumed (rule 23)",Pilot (checked vs filings)
+BBDC,February 2019 Credit Facility,ING,4,800,335,"Partial lender list (3 named, signature pages 2025-11-17)",High
+BCIC,KeyBank Credit Facility,KeyBank,1,150,99,Lead only (rule 7),High
+BCSF,Sumitomo Credit Facility,SMBC,1,68,68,Lead only (rule 7),Medium - commitment to confirm | commitment set = drawn (lower bound)
+CCAP,SPV Asset Facility,Wells Fargo,1,500,343,Lead only (rule 7),High
+CCAP,SMBC Corporate Revolving Facility,SMBC,2,335,275,"Syndicated, lead share assumed (rule 23)",High
+CGBD,Senior Secured Revolving Credit Facility,JPMorgan,2,875.5,367.2,"Syndicated, lead share assumed (rule 23)",High
+CION,UBS Credit Facility,UBS,1,125,100,Lead only (rule 7),High
+CSWC,Corporate Credit Facility,ING,10,595,,"Full lender list (10 banks, signature pages 2026-09-02)",High
+CSWC,CapTrin Credit Facility,Unassigned (agent not identified),1,150,,Lead only (rule 7),Medium
+CSWC,Desert Star Credit Facility,Unassigned (agent not identified),1,100,,Lead only (rule 7),Medium
+FDUS,Revolving Credit Facility,ING,1,140,,Lead only (rule 7),High
+FDUS,SPV Credit Facility,ING,1,225,92,Lead only (rule 7),High
+FSK,Senior Secured Revolving Credit Facility,JPMorgan,6,4700,607,"Partial lender list (5 named, signature pages 2024-08-06)",High
+FSK,Callowhill Credit Facility,Unassigned (agent not identified),1,400,337,Lead only (rule 7),Medium
+GECC,Revolver,City National,1,50,6,Lead only (rule 7),High
+GLAD,Credit Facility,KeyBank,2,385,,"Syndicated, lead share assumed (rule 23)",High
+GSBD,Revolving Credit Facility,Truist,13,1475,461,"Full lender list (13 banks, signature pages 2026-05-07)",High
+KBDC,Corporate Credit Facility,City National,2,475,,"Syndicated, lead share assumed (rule 23)",High
+LIEN,Revolving Line of Credit,Western Alliance,1,91,91,Lead only (rule 7),Medium - commitment to confirm | commitment set = drawn (lower bound)
+MFIC,Senior Secured Facility,JPMorgan,17,1610,648,"Full lender list (17 banks, signature pages 2025-10-02)",High
+MSDL,Truist Credit Facility,Truist,12,2175,1422,"Full lender list (12 banks, signature pages 2026-04-27)",High
+MSDL,BNP Funding Facility,BNP Paribas,1,600,442,Lead only (rule 7),High
+MSIF,SPV Facility,JPMorgan,1,300,,Lead only (rule 7),High
+MSIF,Corporate Facility,EverBank,1,245,,Lead only (rule 7),High
+NCDL,Revolving Credit Facility,SMBC,2,325,109,"Syndicated, lead share assumed (rule 23)",High
+NMFC,NMFC Credit Facility,SMBC,2,537.1,30,"Syndicated, lead share assumed (rule 23)",High
+NMFC,Holdings Credit Facility,Wells Fargo,2,350,391,"Syndicated, lead share assumed (rule 23)",Medium
+OBDC,Revolving Credit Facility,Truist,21,4000,,"Full lender list (21 banks, signature pages 2026-06-30)",High
+OBDC,SPV Asset Facility II,Natixis,1,300,300,Lead only (rule 7),High
+OBDC,SPV Asset Facility V,Societe Generale,1,525,438.5,Lead only (rule 7),High
+OBDC,SPV Asset Facility VI,Deutsche Bank,1,432,432,Lead only (rule 7),Medium | commitment set = drawn (lower bound)
+OCSL,Syndicated Facility,ING,17,1160,,"Full lender list (17 banks, signature pages 2025-11-18)",High
+OCSL,OSI2 Citibank Facility,Citibank,1,,,Lead only (rule 7),Medium - size to confirm
+OFS,Natixis Facility,Natixis,1,80,,Lead only (rule 7),High
+OFS,Banc of California Credit Facility,Banc of California,1,15,,Lead only (rule 7),High
+OTF,Revolving Credit Facility,Truist,12,2680,,"Full lender list (12 banks, signature pages 2026-06-22)",High
+OTF,SPV Asset Facility I,Unassigned (agent not identified),1,700,692,Lead only (rule 7),Medium - lenders not named
+OTF,SPV Asset Facility II,Goldman Sachs,1,400,322,Lead only (rule 7),High
+OTF,SPV Asset Facility V,Deutsche Bank,1,250,74,Lead only (rule 7),High
+PFLT,Truist Credit Facility (Funding I),Truist,10,768,510,"Full lender list (10 banks, signature pages 2026-02-09)",High
+PFX,Credit Facility,BankUnited,1,100,90,Lead only (rule 7),High
+PNNT,Truist Credit Facility,Truist,2,535,282,"Syndicated, lead share assumed (rule 23)",High
+PSBD,BoA Credit Facility,Bank of America,1,200,201,Lead only (rule 7),Medium
+PSBD,Wells Fargo Credit Facility,Wells Fargo,1,200,155,Lead only (rule 7),Medium
+SAR,Live Oak Credit Facility,Live Oak,1,75,38,Lead only (rule 7),High
+SAR,Valley Credit Facility,Valley National,1,85,32,Lead only (rule 7),High
+SCM,Credit Facility,Zions,2,335,228,"Syndicated, lead share assumed (rule 23)",High
+SLRC,Credit Facility (revolver + term),Citibank,2,504,504,"Syndicated, lead share assumed (rule 23)",Medium - size to confirm | commitment set = drawn (lower bound)
+SLRC,SPV Credit Facility (SUNS SPV),Citibank,1,275,124,Lead only (rule 7),High
+TCPC,Operating Facility,Unassigned (agent not identified),1,400,,Lead only (rule 7),Medium
+TCPC,Funding Facility II,Unassigned (agent not identified),1,250,,Lead only (rule 7),Medium
+TCPC,Merger Sub Facility,Citibank,2,325,,"Syndicated, lead share assumed (rule 23)",Medium
+TSLX,Revolving Credit Facility,Truist,15,1525,674,"Full lender list (15 banks, signature pages 2026-05-05)",High
+WHF,Credit Facility,JPMorgan,1,50,0,Lead only (rule 7),High

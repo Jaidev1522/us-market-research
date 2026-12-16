@@ -1,0 +1,234 @@
+{
+"OBDC|Revolving Credit Facility": {
+"lenders": [
+"Truist",
+"ING",
+"MUFG",
+"SMFG (SMBC)",
+"Wells Fargo",
+"RBC",
+"JPMorgan",
+"Santander",
+"CIBC",
+"Goldman Sachs",
+"Bank of America",
+"Deutsche Bank",
+"Natixis (BPCE)",
+"ICBC",
+"Valley National",
+"Stifel",
+"Morgan Stanley",
+"Mizuho",
+"U.S. Bancorp",
+"Credit Agricole",
+"Texas Capital"
+],
+"url": "https://www.sec.gov/Archives/edgar/data/1655888/000119312526290670/d58696dex101.htm",
+"date": "2026-06-30",
+"partial": false
+},
+"OTF|Revolving Credit Facility": {
+"lenders": [
+"Truist",
+"ING",
+"MUFG",
+"SMFG (SMBC)",
+"JPMorgan",
+"Goldman Sachs",
+"Natixis (BPCE)",
+"Bank of America",
+"Mizuho",
+"Regions",
+"U.S. Bancorp",
+"RBC"
+],
+"url": "https://www.sec.gov/Archives/edgar/data/1747777/000119312526277589/d140860dex101.htm",
+"date": "2026-06-22",
+"partial": false
+},
+"GSBD|Revolving Credit Facility": {
+"lenders": [
+"Truist",
+"Bank of America",
+"MUFG",
+"HSBC",
+"Santander",
+"ICBC",
+"Morgan Stanley",
+"ING",
+"Barclays",
+"BNP Paribas",
+"CIBC",
+"First Citizens",
+"BankUnited"
+],
+"url": "https://www.sec.gov/Archives/edgar/data/1572694/000119312526212431/gsbd-ex10_1.htm",
+"date": "2026-05-07",
+"partial": false
+},
+"TSLX|Revolving Credit Facility": {
+"lenders": [
+"Truist",
+"Bank of America",
+"ICBC",
+"Mizuho",
+"Wells Fargo",
+"HSBC",
+"Apple Bank (unlisted)",
+"Citigroup",
+"Goldman Sachs",
+"Morgan Stanley",
+"RBC",
+"Citizens Financial",
+"Stifel",
+"Fifth Third (incl. Comerica)",
+"JPMorgan"
+],
+"url": "https://www.sec.gov/Archives/edgar/data/1508655/000119312526206313/tslx-ex10_1.htm",
+"date": "2026-05-05",
+"partial": false
+},
+"MSDL|Truist Credit Facility": {
+"lenders": [
+"Truist",
+"ING",
+"MUFG",
+"SMFG (SMBC)",
+"RBC",
+"Wells Fargo",
+"Regions",
+"U.S. Bancorp",
+"BNP Paribas",
+"JPMorgan",
+"Stifel",
+"Apple Bank (unlisted)"
+],
+"url": "https://www.sec.gov/Archives/edgar/data/1782524/000119312526182043/d100787dex101.htm",
+"date": "2026-04-27",
+"partial": false
+},
+"OCSL|Syndicated Facility": {
+"lenders": [
+"ING",
+"JPMorgan",
+"Bank of America",
+"RBC",
+"KeyCorp",
+"Barclays",
+"Citigroup",
+"Deutsche Bank",
+"Goldman Sachs",
+"Morgan Stanley",
+"BNP Paribas",
+"MUFG",
+"SMFG (SMBC)",
+"CIBC",
+"Stifel",
+"First Citizens",
+"Wells Fargo"
+],
+"url": "https://www.sec.gov/Archives/edgar/data/1414932/000141493225000022/exhibit1015_ingxoaktreeslc.htm",
+"date": "2025-11-18",
+"partial": false
+},
+"MFIC|Senior Secured Facility": {
+"lenders": [
+"JPMorgan",
+"Truist",
+"BMO",
+"Bank of America",
+"Citigroup",
+"Goldman Sachs",
+"RBC",
+"SMFG (SMBC)",
+"Barclays",
+"ICBC",
+"Mizuho",
+"Natixis (BPCE)",
+"U.S. Bancorp",
+"BNP Paribas",
+"Deutsche Bank",
+"Morgan Stanley",
+"MUFG"
+],
+"url": "https://www.sec.gov/Archives/edgar/data/1278752/000119312525228375/d66561dex101.htm",
+"date": "2025-10-02",
+"partial": false
+},
+"MAIN|Corporate Credit Facility": {
+"lenders": [
+"Truist",
+"Bank OZK",
+"Cullen/Frost",
+"RBC",
+"Zions",
+"Hancock Whitney",
+"Texas Capital",
+"Trustmark",
+"BOK Financial",
+"Fifth Third (incl. Comerica)",
+"Raymond James",
+"Woodforest (unlisted)",
+"First Financial Bankshares"
+],
+"url": "https://www.sec.gov/Archives/edgar/data/1396440/000139644026000082/redline-truistxmainstreetc.htm",
+"date": "2026-06-30",
+"partial": false
+},
+"PFLT|Truist Credit Facility (Funding I)": {
+"lenders": [
+"Truist",
+"Western Alliance",
+"Capital One",
+"RBC",
+"Stifel",
+"Raymond James",
+"Sumitomo Mitsui Trust (unlisted parent: SuMi Trust)",
+"CIBC",
+"Fifth Third (incl. Comerica)",
+"Standard Chartered"
+],
+"url": "https://www.sec.gov/Archives/edgar/data/1504619/000119312526042778/pflt-ex10_3.htm",
+"date": "2026-02-09",
+"partial": false
+},
+"CSWC|Corporate Credit Facility": {
+"lenders": [
+"ING",
+"Apple Bank (unlisted)",
+"Hancock Whitney",
+"Raymond James",
+"Texas Capital",
+"Zions",
+"Mitsubishi HC Capital",
+"RBC",
+"Dime Community",
+"WSFS"
+],
+"url": "https://www.sec.gov/Archives/edgar/data/17313/000001731326000136/a4arcreditagreementcswc_in.htm",
+"date": "2026-09-02",
+"partial": false
+},
+"FSK|Senior Secured Revolving Credit Facility": {
+"lenders": [
+"JPMorgan",
+"ING",
+"SMFG (SMBC)",
+"BMO",
+"Truist"
+],
+"url": "https://www.sec.gov/Archives/edgar/data/1422183/000162828024035234/fskkr-amendmentno4tocredit.htm",
+"date": "2024-08-06",
+"partial": true
+},
+"BBDC|February 2019 Credit Facility": {
+"lenders": [
+"ING",
+"JPMorgan",
+"Fifth Third (incl. Comerica)"
+],
+"url": "https://www.sec.gov/Archives/edgar/data/1379785/000137978525000055/exhibit101amendmentno1toam.htm",
+"date": "2025-11-17",
+"partial": true
+}
+}
