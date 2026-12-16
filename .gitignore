@@ -8,3 +8,14 @@ __pycache__/
 ai_debt/data/*
 !ai_debt/data/.gitkeep
 ai_debt/charts/
+private_credit/data/sec/*
+!private_credit/data/sec/.gitkeep
+private_credit/data/bloomberg/*
+!private_credit/data/bloomberg/.gitkeep
+private_credit/data/bloomberg_venture/*
+!private_credit/data/bloomberg_venture/.gitkeep
+private_credit/work/*
+!private_credit/work/.gitkeep
+private_credit/bank_map/exposure.json
+private_credit/bank_map/exhibits2.json
+*.xlsx
